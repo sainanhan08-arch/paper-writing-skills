@@ -1,0 +1,4 @@
+interface:
+  display_name: "Scopus Writing Workflow"
+  short_description: "Scopus manuscript workflow."
+  default_prompt: "Use $scopus-writing-workflow to help me write my thesis according to Scopus Q3/Q4 journal expectations."

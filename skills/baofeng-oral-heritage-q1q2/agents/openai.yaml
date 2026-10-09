@@ -1,0 +1,4 @@
+interface:
+  display_name: "Baofeng Oral Heritage Q1/Q2"
+  short_description: "Build Baofeng Q1/Q2 manuscripts, anti-AI prose, figures, and audit harnesses."
+  default_prompt: "Use $baofeng-oral-heritage-q1q2 to draft, revise, build figures/tables, or create a harness for my Baofeng oral heritage manuscript with Zotero-first citation planning, anti-AI voice control, and mandatory Q1/Q2 citation-audit quotas."
