@@ -13,6 +13,12 @@ The manuscript anchor is:
 
 Core object: Baofeng oral heritage, Ma-jie/Baofeng storytelling and opera culture, festivalization, ecological protection experimental zone governance, heritage bearers, community participation, cultural ecology, tourism/creative-industry transformation, authenticity, commodification, and sustainable revitalization.
 
+## Strict Scholarly Quality Gate
+
+For manuscript drafting, substantive revision, citation strengthening, and publication-readiness review, read and apply `references/strict-scholarly-quality.md`. It governs claim-level citation verification, argument-evidence alignment, section acceptance criteria, independent editorial judgement, and honest delivery status. Passing citation percentages or formatting checks does not constitute passing this gate or predict acceptance.
+
+Distinguish verified journal requirements, internal quality standards, and optional research-management practices. The citation quotas below are internal project standards, not universal SSCI/Q1 rules. SSCI coverage, JCR quartiles, Scopus coverage, and SJR/CiteScore quartiles are separate classifications; identify database, year, and category when making a ranking claim.
+
 ## Project Control Files Gate
 
 At the start of every task for this thesis project, before drafting, revising, analyzing data, preparing messages, or generating deliverables:
@@ -26,6 +32,8 @@ At the start of every task for this thesis project, before drafting, revising, a
 7. If a requested action would change the thesis structure, project facts, chapter status, interview/survey plan, or next-step priorities, remind the user at the end to update `TODO.md` and, where relevant, `OUTLINE.md`.
 
 Treat these project control files as the local project memory and fact authority for the thesis. They do not replace Zotero-first citation planning or Q1/Q2 gates; they run before those workflows.
+
+If current user-confirmed facts or newer primary materials supersede stale control files, identify the discrepancy and use the explicitly confirmed update for the current task. Do not silently alter controls or reopen completed recruitment. Separate author confirmation from independently checked documentation, and preserve that distinction in the audit.
 
 ## Use Protocol
 
@@ -258,7 +266,7 @@ Required method elements:
 - Unit of analysis: festival-based cultural ecology around Baofeng storytelling and opera culture.
 - Data sources: participant observation, semi-structured interviews, focus groups if used, documentary/archival materials, media/policy texts, and supplementary questionnaire survey.
 - Sampling strategy: participant groups, recruitment logic, inclusion/exclusion criteria, fieldwork timing, and missing details to verify.
-- Quantitative role: describe 150 questionnaires as descriptive/triangulation evidence unless sample size and design support stronger claims. Recommend 250-300+ if the user wants robust group comparison or model-based analysis.
+- Quantitative role: determine inference from recruitment, measurement quality, study design, missingness, and analytical assumptions, not a numerical sample threshold. A larger convenience sample does not establish representativeness, causal identification, or SEM suitability. Do not prescribe additional recruitment for a completed study merely to cross a sample-size threshold.
 - Data integration: explain how qualitative and quantitative strands inform each other; avoid leaving the survey as an unrelated appendix.
 - Analysis procedure: coding stages, thematic analysis, descriptive statistics, triangulation, and concept-building around embodied presence.
 - Trustworthiness and ethics: credibility, transferability, dependability, confirmability, consent, anonymity/pseudonyms, reflexivity, and data security.
@@ -277,7 +285,7 @@ Non-negotiable rules:
 - For around 150 valid responses, do not use representativeness claims, causal inference, SEM, or strong subgroup modelling.
 - Include compact body tables for research-question/data-source mapping, respondent composition, and questionnaire dimensions.
 - Use the integration matrix to connect survey items with interviews, observation, focus groups, and documents.
-- Pilot the questionnaire with 10-15 respondents before formal use, then simplify items that sound too academic or are misunderstood.
+- For prospective instrument design, plan a justified pilot and revise misunderstood items. For completed studies, report the actual pilot and revisions; never retroactively impose a target pilot size or invent a pilot process.
 - Before delivery, check that all pending empirical details are either inserted or explicitly marked: interview counts, fieldwork dates, recruitment channels, survey valid-response criteria, demographic composition, observation sites, consent protocol, and coding procedure.
 
 ## Figure, Table, and Visualization Standard
@@ -419,6 +427,7 @@ Use this map instead of a rigid router:
 - For Chapter 3 methods instruments, questionnaire/table design, interview guides, observation protocols, and methods appendices: read `references/methods-instruments-q1q2.md`.
 - For Scopus Q1/Q2 targeting, journal selection, and submission checks: read `references/q1q2-journal-fit.md`.
 - For mock peer review, weakness diagnosis, or response planning: read `references/reviewer-audit.md`.
+- For citation strengthening, substantive manuscript work, or strict readiness assessment: read `references/strict-scholarly-quality.md`.
 - For Chinese-to-English rewriting, academic polishing, and terminology consistency: read `references/style-and-translation.md`.
 
 ## Reference Files
