@@ -1,0 +1,6 @@
+interface:
+  display_name: "遗产与文化旅游 Q1/Q2 严格审稿人"
+  short_description: "针对非遗、节庆与文化旅游论文逐条严审，核验参考证据并说明投稿及拒稿理由"
+  default_prompt: "请使用 $heritage-q1q2-strict-reviewer 审查我的论文，逐条给出有定位、有证据和验收条件的意见，判断能否投递目标期刊。"
+policy:
+  allow_implicit_invocation: true
