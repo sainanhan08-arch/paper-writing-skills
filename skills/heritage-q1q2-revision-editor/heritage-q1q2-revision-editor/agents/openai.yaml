@@ -1,0 +1,6 @@
+interface:
+  display_name: "遗产与文化旅游论文返修编辑"
+  short_description: "逐条处理审稿意见，实际修改论文并核验改稿、证据、定位与英文回复是否一致"
+  default_prompt: "请使用 $heritage-q1q2-revision-editor 按审稿意见细致返修我的论文，交付修订稿、逐条台账、英文回复稿和未解决事项。"
+policy:
+  allow_implicit_invocation: true
